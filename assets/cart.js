@@ -101,6 +101,7 @@ class CartItems extends HTMLElement {
               targetElement.replaceWith(sourceElement);
             }
           }
+           window.dispatchEvent(new CustomEvent('cart:updated'));
         })
         .catch((e) => {
           console.error(e);
